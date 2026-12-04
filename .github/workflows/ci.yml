@@ -23,3 +23,4 @@ jobs:
 
       - name: Verify the app loads
         run: node -e "require('./backend/app')"
+        // this will throw  an error if the app fails to load, causing the job to fail
